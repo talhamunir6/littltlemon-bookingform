@@ -1,0 +1,27 @@
+:root{
+  --yellow:#f7d44d;
+  --green:#006a4e;
+  --muted:#f6f6f6;
+  --max-width:900px;
+  --container-padding:16px;
+  font-family: Inter, Roboto, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--muted);color:#222}
+.container{max-width:var(--max-width);margin:0 auto;padding:var(--container-padding)}
+.site-header{background:var(--green);color:white;padding:12px 0}
+.site-header .brand{margin:0;font-size:1.5rem}
+.site-header nav a{color:white;margin-left:16px;text-decoration:none}
+.app main{padding:24px 0}
+.site-footer{background:#222;color:white;padding:12px 0;margin-top:32px}
+form.booking-form{background:white;padding:20px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+.form-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.form-field{flex:1;min-width:180px;display:flex;flex-direction:column}
+label{font-weight:600;margin-bottom:6px}
+input,select,textarea{padding:8px;border:1px solid #ddd;border-radius:4px}
+button{background:var(--yellow);border:none;padding:10px 14px;border-radius:6px;font-weight:600;cursor:pointer}
+.error{color:#b00020;font-size:0.9rem;margin-top:6px}
+.confirmation{background:#e6ffef;border:1px solid #bde7c7;padding:12px;border-radius:6px;margin-top:12px}
+@media (max-width:600px){
+  .form-row{flex-direction:column}
+}
